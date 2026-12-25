@@ -1,0 +1,10 @@
+{
+  "version": "2.1.60.1227",
+  "releaseDate": "2026-12-25",
+  "changelog": "优化画中画播放、音量同步和安装升级流程。\n首次安装默认跟随系统主题。",
+  "downloadUrl": "https://github.com/z1p31/cztv-relaese/releases",
+  "downloads": {
+    "amd64": "",
+    "arm64": ""
+  }
+}
